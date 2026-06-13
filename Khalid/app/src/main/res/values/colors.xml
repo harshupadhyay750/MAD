@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Deep Purple/Indigo Palette -->
+    <color name="primary">#673AB7</color>
+    <color name="primary_dark">#512DA8</color>
+    <color name="primary_light">#D1C4E9</color>
+    <color name="accent">#00BCD4</color>
+
+    <!-- Gradients -->
+    <color name="grad_start">#673AB7</color>
+    <color name="grad_end">#3F51B5</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="bg_light">#F8F9FA</color>
+</resources>

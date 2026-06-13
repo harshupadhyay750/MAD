@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1092186266127",
+    "project_id": "day8-95680",
+    "storage_bucket": "day8-95680.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092186266127:android:48402112e5a25d8c63217a",
+        "android_client_info": {
+          "package_name": "com.techiguru.day_8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa40YAEKnYKTH9tL2u3XCH850qawDU2U0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

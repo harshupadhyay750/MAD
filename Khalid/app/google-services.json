@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "733224130124",
+    "project_id": "khalidu-a09c3",
+    "storage_bucket": "khalidu-a09c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733224130124:android:cd9a7f6f967db7edf806e9",
+        "android_client_info": {
+          "package_name": "com.techiguru.khalid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8mFUi4pFDuSakw3f4LFnPnx_k4uvI-oo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
